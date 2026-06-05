@@ -1,0 +1,6 @@
+{
+  "name": "大學生早晨救星系統",
+  "description": "準時起床、快速穿搭、聰明選早餐！專為大學生設計的早晨救星，提供鬧鐘數學挑戰、智能快速穿搭、幸運早餐輪盤與出門步行地圖導航，擺脫早晨遲到與選擇障礙。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
